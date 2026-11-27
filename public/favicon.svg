@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="lensGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="surfaceGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181B" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#surfaceGrad)" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#lensGrad)" stroke-opacity="0.45" stroke-width="3" />
+  <!-- Left curly brace -->
+  <path d="M23 18C19.5 18 18 19.8 18 23V27.5C18 29.8 16.4 31.2 14 31.2V32.8C16.4 32.8 18 34.2 18 36.5V41C18 44.2 19.5 46 23 46" stroke="url(#lensGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Right curly brace -->
+  <path d="M41 18C44.5 18 46 19.8 46 23V27.5C46 29.8 47.6 31.2 50 31.2V32.8C47.6 32.8 46 34.2 46 36.5V41C46 44.2 44.5 46 41 46" stroke="url(#lensGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Center optical lens node -->
+  <circle cx="32" cy="32" r="6.5" stroke="#34D399" stroke-width="3" />
+  <circle cx="32" cy="32" r="2.2" fill="#38BDF8" />
+</svg>
