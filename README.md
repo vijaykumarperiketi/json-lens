@@ -10,7 +10,7 @@
 
 ## Live Demo
 
-- **Live Application URL:** *(Pending final deployment verification)*
+- **Live Application URL:** [https://json-lens-inky.vercel.app](https://json-lens-inky.vercel.app)
 - **GitHub Repository:** [https://github.com/vijaykumarperiketi/json-lens](https://github.com/vijaykumarperiketi/json-lens)
 
 ---
